@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boom Kings – Support</title>
+<meta name="description" content="Help and contact for the game Boom Kings.">
+<meta property="og:title" content="Boom Kings – Support">
+<meta property="og:description" content="Help and contact for the game Boom Kings.">
+<meta property="og:image" content="https://ifinder91.github.io/boom-kings/bilder/vorschau.jpg">
+<link rel="icon" href="bilder/icon.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button></div>
+<main class="sand" style="padding-top:84px"><div class="wrap"><h1 class="ribbon"><span lang="en">Help & Support</span><span lang="de">Hilfe & Support</span></h1>
+<details class="paper"><summary><span lang="en">How do I aim and fire?</span><span lang="de">Wie ziele und schieße ich?</span></summary><p lang="en">Pull back anywhere on the screen like a slingshot. The direction sets the angle, the distance sets the powder. Let go to fire. The wind sock at the top shows how the wind pushes your ball.</p><p lang="de">Zieh irgendwo auf dem Bildschirm zurück wie bei einer Schleuder. Die Richtung bestimmt den Winkel, die Länge das Pulver. Loslassen feuert. Der Windsack oben zeigt, wohin der Wind deine Kugel drückt.</p></details>
+<details class="paper"><summary><span lang="en">How do I win?</span><span lang="de">Wie gewinne ich?</span></summary><p lang="en">Knock down or capture the enemy king, or wreck the castle until they surrender. After 30 rounds, the stronger castle wins.</p><p lang="de">Triff oder fange den gegnerischen König oder zerlege die Burg, bis der Gegner aufgibt. Nach 30 Runden gewinnt die stärkere Burg.</p></details>
+<details class="paper"><summary><span lang="en">When do I get new quests?</span><span lang="de">Wann gibt es neue Aufgaben?</span></summary><p lang="en">Daily quests change at midnight, weekly quests on Monday, by the clock of your device. Finished rewards you forgot are credited automatically.</p><p lang="de">Tagesaufgaben wechseln um Mitternacht, Wochenaufgaben am Montag, nach der Uhr deines Geräts. Vergessene Belohnungen werden automatisch gutgeschrieben.</p></details>
+<details class="paper"><summary><span lang="en">How do I move my progress to another device?</span><span lang="de">Wie kommt mein Spielstand auf ein anderes Gerät?</span></summary><p lang="en">Use the same Apple Account on both devices and turn on iCloud. Your progress then syncs by itself. This can take a moment.</p><p lang="de">Melde dich auf beiden Geräten mit demselben Apple Account an und schalte iCloud ein. Der Spielstand gleicht sich dann von selbst ab. Das kann einen Moment dauern.</p></details>
+<details class="paper"><summary><span lang="en">I cannot see the leaderboards</span><span lang="de">Ich sehe die Ranglisten nicht</span></summary><p lang="en">Leaderboards need Game Center. Open the Settings app, choose Game Center and sign in.</p><p lang="de">Für die Ranglisten brauchst du Game Center. Öffne die Einstellungen-App, tippe auf Game Center und melde dich an.</p></details>
+<details class="paper"><summary><span lang="en">How do I delete my progress?</span><span lang="de">Wie lösche ich meinen Spielstand?</span></summary><p lang="en">Delete the game from your device. To remove the iCloud copy as well, write to us and we will guide you through it.</p><p lang="de">Lösche das Spiel von deinem Gerät. Wenn auch die Kopie in iCloud weg soll, schreib uns, wir helfen dir dabei.</p></details>
+<div class="paper mail"><span lang="en">Found a bug, have an idea or need help?</span><span lang="de">Fehler gefunden, eine Idee oder brauchst du Hilfe?</span><br><a href="mailto:evro89@hotmail.de?subject=Boom%20Kings">evro89@hotmail.de</a></div></div></main>
+<footer><a href="index.html">Boom Kings</a><a href="support.html">Support</a><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="de">Datenschutz</span></a><br>© 2026 Boom Kings</footer>
+<script>
+(function(){var q=new URLSearchParams(location.search).get('lang'),s=null;try{s=localStorage.getItem('lang')}catch(e){}
+var l=q||s||((navigator.language||'en').slice(0,2)==='de'?'de':'en');set(l==='de'?'de':'en');
+function set(l){var h=document.documentElement;h.dataset.l=l;h.lang=l;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}})})();
+</script>
+</body>
+</html>
